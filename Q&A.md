@@ -34,7 +34,7 @@ Excel软件是可以选择用什么编码去保存文件的
 
 2.  生成html网页编码格式
 
-    生成html网页也是用的服务器操作系统默认编码(java系统属性：`sun.jnu.encoding`)，比如用浏览器用手动更改编码格式为`utf-8`或`gbk`打开没有问题，但是用浏览器默认编码就有问题，此时可调整系统配置文件中的配置项`converted.file.charset`可解决此类乱码问题, 详见 [编码配置](https://kkview.cn/zh-cn/docs/config.html)
+    生成html网页也是用的服务器操作系统默认编码(java系统属性：`sun.jnu.encoding`)，比如用浏览器用手动更改编码格式为`utf-8`或`gbk`打开没有问题，但是用浏览器默认编码就有问题，此时可调整系统配置文件中的配置项`converted.file.charset`可解决此类乱码问题, 详见 [编码配置](https://github.com/ihwf/kkFileView/wiki/%E9%85%8D%E7%BD%AE%E8%AF%B4%E6%98%8E)
 
 ### Q：Linux下运行startup.sh脚本报错：/bin/bash^M: bad interpreter: No such file or directory
 
