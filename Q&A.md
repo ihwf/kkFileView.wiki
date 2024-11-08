@@ -19,7 +19,7 @@ A：乱码问题可能有如下两个原因
 *   字体问题
 
     大部分Linux系统上并没有预装中文字体或字体不全，需要把常用字体拷贝到Linux服务器上，具体操作如下：
-下载如下字体包 [https://kkview.cn/resource/fonts.zip](https://kkview.cn/resource/fonts.zip) 文件解压完整拷贝到Linux下的 /usr/share/fonts目录。然后依次执行mkfontscale 、mkfontdir 、fc-cache使字体生效
+下载如下字体包 [https://github.com/ihwf/kkFileView/releases/download/fonts/fonts.zip](https://github.com/ihwf/kkFileView/releases/download/fonts/fonts.zip) 文件解压完整拷贝到Linux下的 /usr/share/fonts目录。然后依次执行mkfontscale 、mkfontdir 、fc-cache使字体生效
 
 *   编码问题
 
