@@ -14,12 +14,12 @@
 docker pull keking/kkfileview:4.1.0
 
 # 网络环境不方便访问docker中央仓库
-wget https://kkview.cn/resource/kkFileView-4.1.0-docker.tar
-docker load -i kkFileView-4.1.0-docker.tar
+wget https://github.com/ihwf/kkFileView/releases/download/fonts/kkfileview_4_3_0_docker_image.tar
+docker load -i kkfileview_4_3_0_docker_image.tar
 ```
 运行
 ```
-docker run -it -p 8012:8012 keking/kkfileview:4.1.0
+docker run -it -p 8012:8012 vulhub/kkfileview:4.3.0
 ```
 浏览器访问容器8012端口 `http://127.0.0.1:8012` 即可看到项目演示用首页
 # 3. 项目接入使用
