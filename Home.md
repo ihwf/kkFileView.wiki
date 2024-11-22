@@ -19,7 +19,7 @@ docker load -i kkfileview_4_3_0_docker_image.tar
 ```
 运行
 ```
-docker run -it -p 8012:8012 vulhub/kkfileview:4.3.0
+docker run -it -p 8012:8012 keking/kkfileview:4.3.0
 ```
 浏览器访问容器8012端口 `http://127.0.0.1:8012` 即可看到项目演示用首页
 # 3. 项目接入使用
